@@ -1,0 +1,18 @@
+# Large or regenerable files
+data/raw/*.csv
+data/processed/*.sqlite
+data/processed/*.csv
+
+# Synthetic test output must never be committed as if it were real results
+outputs/_sample/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/

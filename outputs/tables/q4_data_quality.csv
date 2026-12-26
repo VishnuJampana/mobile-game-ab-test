@@ -1,0 +1,6 @@
+metric,value,pct_of_users
+"players with 0 rounds (installed, never played)",3994,4.43
+0 rounds but marked retained on day 1 (inconsistent?),87,0.1
+retained on day 7 but not on day 1,3599,3.99
+players whose rounds were capped as outliers,91,0.1
+"players with more than 1,000 rounds",116,0.13
